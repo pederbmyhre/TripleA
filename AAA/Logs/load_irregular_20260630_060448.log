@@ -1,0 +1,22 @@
+2026-06-30 06:04:48,550 INFO    === load_irregular run started; logging to C:\Users\peder\OneDrive\Desktop\ClaudeCode\AAA\Logs\load_irregular_20260630_060448.log ===
+2026-06-30 06:04:48,550 INFO    Archive folder present: C:\Users\peder\OneDrive\Desktop\ClaudeCode\AAA\Irregular_Files\archive
+2026-06-30 06:04:48,550 INFO    Differences found vs irregular_data_20260630_060143.txt.
+2026-06-30 06:04:48,573 INFO    Parsed 5 table block(s): TOYS, FURNITURE, VEHICLES, TOOLS, GADGETS
+2026-06-30 06:04:48,627 INFO    Table block 'TOYS' -> [dbo].[TOYS]
+2026-06-30 06:04:48,646 INFO      table [TOYS] exists -> disabling 1 index(es), truncating
+2026-06-30 06:04:48,653 INFO      imported 2 row(s) into [TOYS]
+2026-06-30 06:04:48,669 INFO    Table block 'FURNITURE' -> [dbo].[FURNITURE]
+2026-06-30 06:04:48,689 INFO      table [FURNITURE] exists -> disabling 1 index(es), truncating
+2026-06-30 06:04:48,698 INFO      imported 3 row(s) into [FURNITURE]
+2026-06-30 06:04:48,711 INFO    Table block 'VEHICLES' -> [dbo].[VEHICLES]
+2026-06-30 06:04:48,728 INFO      table [VEHICLES] exists -> disabling 1 index(es), truncating
+2026-06-30 06:04:48,734 INFO      imported 5 row(s) into [VEHICLES]
+2026-06-30 06:04:48,746 INFO    Table block 'TOOLS' -> [dbo].[TOOLS]
+2026-06-30 06:04:48,759 INFO      table [TOOLS] exists -> disabling 1 index(es), truncating
+2026-06-30 06:04:48,766 INFO      imported 2 row(s) into [TOOLS]
+2026-06-30 06:04:48,781 INFO    Table block 'GADGETS' -> [dbo].[GADGETS]
+2026-06-30 06:04:48,782 INFO      creating table [dbo].[GADGETS]
+2026-06-30 06:04:48,795 INFO      imported 2 row(s) into [GADGETS]
+2026-06-30 06:04:48,815 INFO    Archived current file -> irregular_data_20260630_060448.txt
+2026-06-30 06:04:48,815 INFO    Done.
+2026-06-30 06:04:48,815 INFO    === load_irregular run finished: SUCCESS ===

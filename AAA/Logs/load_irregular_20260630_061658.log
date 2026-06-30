@@ -1,0 +1,5 @@
+2026-06-30 06:16:58,382 INFO    === load_irregular run started; logging to C:\Users\peder\OneDrive\Desktop\ClaudeCode\AAA\Logs\load_irregular_20260630_061658.log ===
+2026-06-30 06:16:58,382 INFO    Archive folder present: C:\Users\peder\OneDrive\Desktop\ClaudeCode\AAA\Irregular_Files\archive
+2026-06-30 06:16:58,385 INFO    No differences vs irregular_data_20260630_060448.txt.
+2026-06-30 06:16:58,385 INFO    Nothing to do.
+2026-06-30 06:16:58,385 INFO    === load_irregular run finished: SUCCESS ===

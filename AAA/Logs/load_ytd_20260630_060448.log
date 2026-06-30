@@ -1,0 +1,18 @@
+2026-06-30 06:04:48,149 INFO    === load_ytd run started; logging to C:\Users\peder\OneDrive\Desktop\ClaudeCode\AAA\Logs\load_ytd_20260630_060448.log ===
+2026-06-30 06:04:48,341 INFO    Non-clustered indexes found: ['IX_PaymentData_Month', 'IX_PaymentData_Name']
+2026-06-30 06:04:48,342 INFO    Truncating [dbo].[PaymentData] ...
+2026-06-30 06:04:48,344 INFO      - disabling index IX_PaymentData_Month
+2026-06-30 06:04:48,347 INFO      - disabling index IX_PaymentData_Name
+2026-06-30 06:04:48,351 INFO    Discovered 4 folder(s) under C:\Users\peder\OneDrive\Desktop\ClaudeCode\AAA\YTD_Files
+2026-06-30 06:04:48,352 INFO    Folder Month01: 1 csv file(s)
+2026-06-30 06:04:48,360 INFO        + Month01Data.csv: 2 row(s)
+2026-06-30 06:04:48,362 INFO    Folder Month02: 1 csv file(s)
+2026-06-30 06:04:48,365 INFO        + Month02Data.csv: 2 row(s)
+2026-06-30 06:04:48,365 INFO    Folder Month03: 1 csv file(s)
+2026-06-30 06:04:48,369 INFO        + Month03Data.csv: 2 row(s)
+2026-06-30 06:04:48,369 INFO    Folder Month04: 1 csv file(s)
+2026-06-30 06:04:48,371 INFO        + Month04Data.csv: 2 row(s)
+2026-06-30 06:04:48,373 INFO    Rebuilding indexes ...
+2026-06-30 06:04:48,389 INFO    Updating statistics (FULLSCAN) ...
+2026-06-30 06:04:48,404 INFO    Done. Inserted 8 row(s); table now holds 8 row(s).
+2026-06-30 06:04:48,405 INFO    === load_ytd run finished: SUCCESS ===
